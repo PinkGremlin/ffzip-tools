@@ -15,19 +15,19 @@ The executable is `target/release/ffzip` on Linux and macOS, or
 ## Usage
 
 ```text
-ffzip [-j threads] [-l|--level 0..9] c <archive.zip> <file>...
+ffzip [-j threads] [-l|--level 0..9] c <archive.zip> <path>...
 ffzip [-j threads] x <archive.zip> [outdir]
 ```
 
 ```sh
-ffzip c backup.zip notes.txt data.bin
+ffzip c backup.zip notes.txt project/
 ffzip x backup.zip restored
 ffzip -j 8 -l 6 c backup.zip data.bin
 ```
 
-Extraction defaults to the current directory. Compression defaults to level 9;
-level 0 stores files without compression. The default worker count is based on
-the available CPUs.
+Extraction defaults to the current directory. Compression accepts files and directories;
+directories are stored recursively. Compression defaults to level 9; level 0 stores files
+without compression. The default worker count is based on the available CPUs.
 
 ## Tests
 
