@@ -10,7 +10,7 @@ name = "ffzip"
 path = "src/main.rs"
 
 [dependencies]
-ffzip-rs = { git = "https://github.com/PinkGremlin/ffzip-rs.git", rev = "ab91b3473693a60f9e6aeea2e6bdc9120a53b2c1" }
+ffzip-rs = { git = "https://github.com/PinkGremlin/ffzip-rs.git", rev = "fa43bab28b1c1047c52c688aedd3f7318639ba1b" }
 
 [dev-dependencies]
 flate2 = { version = "=1.1.11", default-features = false, features = ["zlib-rs"] }
