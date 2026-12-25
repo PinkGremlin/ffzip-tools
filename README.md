@@ -6,7 +6,7 @@ command creates and extracts ZIP archives on Linux, macOS, and Windows.
 ## Build
 
 ```sh
-cargo build --release --locked
+cargo build --release
 ```
 
 The executable is `target/release/ffzip` on Linux and macOS, or
@@ -31,6 +31,4 @@ without compression. The default worker count is based on the available CPUs.
 
 ## Tests
 
-Run `cargo test --locked` on any supported platform. On Linux, run
-`bash tests/run_tests.sh` for ZIP compatibility checks with `unzip`, Python,
-and `7z` when installed.
+Run `cargo test` on any supported platform.
